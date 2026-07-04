@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>ChatWave - Edit Message</title>
+</head>
+<body>
+    <div class="form-page">
+        <div class="form-card">
+            <div class="form-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+            </div>
+            <h3>Edit Message</h3>
+
+            <!-- submits here -> uses method-override to send a real PUT request -->
+            <form method="POST" action="/chats/<%= chat._id%>?_method=PUT">
+                <div class="field">
+                    <label for="msg">Message</label>
+                    <textarea id="msg" name="msg" rows="6"><%= chat.msg %></textarea>
+                </div>
+
+                <button class="submit-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                    Save Changes
+                </button>
+            </form>
+
+            <a class="back-link" href="/chats">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                back to all chats
+            </a>
+        </div>
+    </div>
+</body>
+</html>

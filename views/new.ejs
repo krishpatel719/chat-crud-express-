@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>ChatWave - New Message</title>
+</head>
+<body>
+    <div class="form-page">
+        <div class="form-card">
+            <div class="form-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4Z"/></svg>
+            </div>
+            <h3>New Message</h3>
+
+            <!-- submits here -> creates a chat doc and redirects back to /chats -->
+            <form method="POST" action="/chats">
+                <div class="field">
+                    <label for="from">From</label>
+                    <input id="from" placeholder="who are you?" name="from" required/>
+                </div>
+
+                <div class="field">
+                    <label for="to">To</label>
+                    <input id="to" placeholder="who is this for?" name="to" required/>
+                </div>
+
+                <div class="field">
+                    <label for="msg">Message</label>
+                    <textarea id="msg" name="msg" rows="4" placeholder="write your message here" required></textarea>
+                </div>
+
+                <button class="submit-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4Z"/></svg>
+                    Send
+                </button>
+            </form>
+
+            <a class="back-link" href="/chats">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                back to all chats
+            </a>
+        </div>
+    </div>
+</body>
+</html>
